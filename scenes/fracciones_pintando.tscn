@@ -1,0 +1,201 @@
+[gd_scene load_steps=20 format=3 uid="uid://cvop0djowxxrj"]
+
+[ext_resource type="Script" uid="uid://beferoa2fsx1i" path="res://scripts/fracciones_pintando.gd" id="1_7txm7"]
+[ext_resource type="Texture2D" uid="uid://cdxtivw15m1t2" path="res://sprites/UI/buttons/Orange Button Icons.png" id="2_a42l0"]
+[ext_resource type="FontFile" uid="uid://bwoh55ggub5sy" path="res://font/RebellionSquad-ZpprZ.ttf" id="2_g18b4"]
+[ext_resource type="Texture2D" uid="uid://ckxujtr42r7en" path="res://sprites/UI/buttons/Green Buttons Icons.png" id="2_rnv1g"]
+[ext_resource type="Texture2D" uid="uid://cehrhv3o08v67" path="res://sprites/UI/Dialouge UI/GUI.png" id="3_mu45f"]
+[ext_resource type="Texture2D" uid="uid://dqn76scklkwnp" path="res://sprites/Mundo/Bakcgrounds/Back2.png" id="4_36dbj"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uclre"]
+texture = ExtResource("2_a42l0")
+region_rect = Rect2(97, 96.8028, 30, 30.274)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0qir8"]
+texture = ExtResource("2_a42l0")
+region_rect = Rect2(97, 96.9367, 30, 30.122)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_sevos"]
+texture = ExtResource("2_a42l0")
+region_rect = Rect2(129, 96.8778, 30, 30.3769)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_goqed"]
+texture = ExtResource("2_a42l0")
+region_rect = Rect2(161, 96.8328, 30, 30.4768)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m4upo"]
+texture = ExtResource("2_rnv1g")
+region_rect = Rect2(192.921, 129, 30.2732, 30)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hujym"]
+texture = ExtResource("2_rnv1g")
+region_rect = Rect2(192.797, 129, 30.3739, 30)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7yps7"]
+texture = ExtResource("2_rnv1g")
+region_rect = Rect2(224.757, 129, 30.4883, 30)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3rafo"]
+texture = ExtResource("2_rnv1g")
+region_rect = Rect2(256.733, 129, 30.5354, 30)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mu45f"]
+texture = ExtResource("2_a42l0")
+region_rect = Rect2(192.921, 96.8028, 30.2732, 30.274)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rnv1g"]
+texture = ExtResource("2_a42l0")
+region_rect = Rect2(192.797, 96.9367, 30.3739, 30.122)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_36dbj"]
+texture = ExtResource("2_a42l0")
+region_rect = Rect2(224.757, 96.8778, 30.4883, 30.3769)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_g18b4"]
+texture = ExtResource("2_a42l0")
+region_rect = Rect2(256.733, 96.8328, 30.5354, 30.4768)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4bdin"]
+texture = ExtResource("3_mu45f")
+texture_margin_left = 2.14906
+texture_margin_top = 2.2704
+texture_margin_right = 2.53912
+texture_margin_bottom = 2.24953
+region_rect = Rect2(49.0436, 96.8765, 30.1809, 30.18)
+
+[node name="FraccionesPintando" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7txm7")
+
+[node name="Background" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.214703, 0.214703, 0.214703, 1)
+
+[node name="Title" type="Label" parent="."]
+z_index = 2
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -152.5
+offset_right = 152.5
+offset_bottom = 45.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.917647, 0.384314, 0.384314, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_g18b4")
+theme_override_font_sizes/font_size = 32
+text = " Fracciones del Payaso"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="UI" type="VBoxContainer" parent="."]
+z_index = 2
+layout_mode = 1
+offset_right = 1154.0
+offset_bottom = 220.0
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="question_label" type="Label" parent="UI"]
+z_index = 1
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Pregunta aparecerá aquí"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonContainer" type="HBoxContainer" parent="UI"]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="NextButton" type="Button" parent="UI/ButtonContainer"]
+z_index = 3
+texture_filter = 1
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxTexture_uclre")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_0qir8")
+theme_override_styles/hover = SubResource("StyleBoxTexture_sevos")
+theme_override_styles/normal = SubResource("StyleBoxTexture_goqed")
+
+[node name="CheckButton" type="Button" parent="UI/ButtonContainer"]
+z_index = 3
+texture_filter = 1
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxTexture_m4upo")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_hujym")
+theme_override_styles/hover = SubResource("StyleBoxTexture_7yps7")
+theme_override_styles/normal = SubResource("StyleBoxTexture_3rafo")
+
+[node name="Back2" type="Sprite2D" parent="UI/ButtonContainer"]
+z_index = -2
+position = Vector2(576.5, 206)
+scale = Vector2(0.750651, 0.634766)
+texture = ExtResource("4_36dbj")
+
+[node name="GameArea" type="CenterContainer" parent="."]
+z_index = 3
+custom_minimum_size = Vector2(400, 300)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -328.0
+offset_top = -162.0
+offset_right = 72.0
+offset_bottom = 138.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Circle" type="Control" parent="GameArea"]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+
+[node name="segments_container" type="Node2D" parent="GameArea/Circle"]
+position = Vector2(125, 125)
+
+[node name="result_label" type="Label" parent="."]
+layout_mode = 2
+offset_left = 452.0
+offset_top = 192.0
+offset_right = 565.0
+offset_bottom = 243.0
+
+[node name="ExitButton" type="Button" parent="."]
+z_index = 3
+texture_filter = 1
+layout_mode = 0
+offset_left = 9.0
+offset_top = 4.0
+offset_right = 87.0
+offset_bottom = 75.0
+theme_override_styles/focus = SubResource("StyleBoxTexture_mu45f")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_rnv1g")
+theme_override_styles/hover = SubResource("StyleBoxTexture_36dbj")
+theme_override_styles/normal = SubResource("StyleBoxTexture_g18b4")
+
+[node name="Panel" type="Panel" parent="."]
+z_index = 1
+texture_filter = 1
+layout_mode = 0
+offset_left = 296.0
+offset_top = -5.0
+offset_right = 886.0
+offset_bottom = 103.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_4bdin")

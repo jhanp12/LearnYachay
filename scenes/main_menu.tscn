@@ -1,0 +1,203 @@
+[gd_scene load_steps=14 format=3 uid="uid://bisfcwibc3bir"]
+
+[ext_resource type="Script" uid="uid://cjkiht01rny5v" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="Texture2D" uid="uid://bemr2u0gqq7al" path="res://scenes/f6966100-70cb-487e-96b6-a1eeb9ef5b90-removebg-preview.png" id="2_rtw2f"]
+[ext_resource type="FontFile" uid="uid://bwoh55ggub5sy" path="res://font/RebellionSquad-ZpprZ.ttf" id="2_tbmy8"]
+[ext_resource type="Shader" uid="uid://cyb5vxv6xxoba" path="res://scenes/scrorll.gdshader" id="3_wu84c"]
+[ext_resource type="Texture2D" uid="uid://bf40200iyxlyo" path="res://sprites/Mundo/Bakcgrounds/4.png" id="4_8ln24"]
+[ext_resource type="Texture2D" uid="uid://b37wtje5t2ijt" path="res://sprites/Mundo/Bakcgrounds/2.png" id="5_rtw2f"]
+[ext_resource type="Texture2D" uid="uid://b0wxmc460v7ad" path="res://sprites/Mundo/Bakcgrounds/1.png" id="6_oa1go"]
+[ext_resource type="Texture2D" uid="uid://whmpqlnsihlj" path="res://scenes/LearnYachay.png" id="7_oa1go"]
+[ext_resource type="AudioStream" uid="uid://30kr0lijn5lu" path="res://audio/LOBI/ambient-piano-and-strings-10711.ogg" id="9_jk1qb"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bqqt6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_rtw2f")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rtw2f"]
+shader = ExtResource("3_wu84c")
+shader_parameter/speed = 0.0100002
+shader_parameter/speed_layer_2 = 0.5
+shader_parameter/enable_parallax = false
+shader_parameter/use_background_layer = false
+shader_parameter/background_speed = 0.2
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_tbmy8"]
+shader = ExtResource("3_wu84c")
+shader_parameter/speed = -0.00199976
+shader_parameter/speed_layer_2 = 0.5
+shader_parameter/enable_parallax = false
+shader_parameter/use_background_layer = false
+shader_parameter/background_speed = 0.2
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jk1qb"]
+shader = ExtResource("3_wu84c")
+shader_parameter/speed = 0.00400024
+shader_parameter/speed_layer_2 = 0.5
+shader_parameter/enable_parallax = false
+shader_parameter/use_background_layer = false
+shader_parameter/background_speed = 0.2
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l6cm7")
+
+[node name="ExitButton" type="Button" parent="."]
+layout_mode = 1
+offset_left = 9.0
+offset_top = 11.0
+offset_right = 65.0
+offset_bottom = 56.0
+text = "❌"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+custom_minimum_size = Vector2(600, 500)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.911833, 0.423718, 1.92523e-07, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_tbmy8")
+theme_override_font_sizes/font_size = 50
+text = "LEARN YACHAY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SubtitleLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.865791, 0.376152, 0.710594, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+text = "\"Escribe tu nombre para comenzar\""
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Spacer1" type="Control" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="NameContainer" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+alignment = 1
+
+[node name="NameInput" type="LineEdit" parent="VBoxContainer/NameContainer"]
+custom_minimum_size = Vector2(300, 40)
+layout_mode = 2
+placeholder_text = "\"Tu nombre aquí...\""
+
+[node name="SaveButton" type="Button" parent="VBoxContainer/NameContainer"]
+custom_minimum_size = Vector2(120, 40)
+layout_mode = 2
+text = "💾 Guardar"
+
+[node name="Spacer2" type="Control" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="SavedNamesContainer" type="VBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="SavedNamesLabel" type="Label" parent="VBoxContainer/SavedNamesContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "\"Nombres guardados:\""
+
+[node name="SavedNamesList" type="VBoxContainer" parent="VBoxContainer/SavedNamesContainer"]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+
+[node name="Spacer3" type="Control" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="VBoxContainer"]
+custom_minimum_size = Vector2(200, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0.913725, 0.423529, 0, 1)
+theme_override_fonts/font = ExtResource("2_tbmy8")
+theme_override_font_sizes/font_size = 24
+text = "🎮 ¡JUGAR!"
+
+[node name="MascotContainer" type="Control" parent="."]
+anchors_preset = 0
+offset_left = 941.0
+offset_top = 231.0
+offset_right = 1150.0
+offset_bottom = 493.0
+
+[node name="MascotSprite" type="AnimatedSprite2D" parent="MascotContainer"]
+position = Vector2(104.75, 116.75)
+scale = Vector2(0.529, 0.553)
+sprite_frames = SubResource("SpriteFrames_bqqt6")
+
+[node name="audio_player" type="AudioStreamPlayer" parent="MascotContainer"]
+
+[node name="MainAudioPlayer" type="AudioStreamPlayer" parent="."]
+
+[node name="DeleteDialog" type="AcceptDialog" parent="."]
+title = "⚠️ Confirmar borrado"
+position = Vector2i(375, 255)
+size = Vector2i(400, 200)
+popup_window = true
+
+[node name="Node" type="Node" parent="."]
+
+[node name="4" type="Sprite2D" parent="Node"]
+z_index = -1
+texture_filter = 1
+material = SubResource("ShaderMaterial_rtw2f")
+position = Vector2(578.5, 323)
+scale = Vector2(2.00174, 2.01852)
+texture = ExtResource("4_8ln24")
+
+[node name="2" type="Sprite2D" parent="Node"]
+z_index = -2
+texture_filter = 1
+material = SubResource("ShaderMaterial_tbmy8")
+position = Vector2(579, 322)
+scale = Vector2(2, 1.99383)
+texture = ExtResource("5_rtw2f")
+
+[node name="1" type="Sprite2D" parent="Node"]
+z_index = -3
+texture_filter = 1
+material = SubResource("ShaderMaterial_jk1qb")
+position = Vector2(576.5, 325)
+scale = Vector2(2.00521, 1.98765)
+texture = ExtResource("6_oa1go")
+
+[node name="LearnYachay" type="Sprite2D" parent="."]
+position = Vector2(1093.5, 57.5)
+scale = Vector2(0.472656, 0.425781)
+texture = ExtResource("7_oa1go")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("9_jk1qb")
+volume_db = -10.065
+autoplay = true

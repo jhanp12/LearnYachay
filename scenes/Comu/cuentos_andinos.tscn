@@ -1,0 +1,186 @@
+[gd_scene load_steps=10 format=3 uid="uid://cr87qm3u33nqb"]
+
+[ext_resource type="Script" uid="uid://ccdp2eomh2ld6" path="res://scripts/comu/cuentos_andinos.gd" id="1_62f0s"]
+[ext_resource type="Texture2D" uid="uid://cgehcrbqcmnsn" path="res://sprites/Images/orig.png" id="2_dme2h"]
+[ext_resource type="Texture2D" uid="uid://cutwwu4fc3odv" path="res://sprites/Images/condor.png" id="3_dme2h"]
+[ext_resource type="FontFile" uid="uid://bwoh55ggub5sy" path="res://font/RebellionSquad-ZpprZ.ttf" id="3_mf8ej"]
+[ext_resource type="Texture2D" uid="uid://cdxtivw15m1t2" path="res://sprites/UI/buttons/Orange Button Icons.png" id="4_1h4pm"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mf8ej"]
+texture = ExtResource("4_1h4pm")
+region_rect = Rect2(192.921, 96.8028, 30.2732, 30.274)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ua0sw"]
+texture = ExtResource("4_1h4pm")
+region_rect = Rect2(192.797, 96.9367, 30.3739, 30.122)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pku2u"]
+texture = ExtResource("4_1h4pm")
+region_rect = Rect2(224.757, 96.8778, 30.4883, 30.3769)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3yj3f"]
+texture = ExtResource("4_1h4pm")
+region_rect = Rect2(256.733, 96.8328, 30.5354, 30.4768)
+
+[node name="CuentosAndinos" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_62f0s")
+
+[node name="Orig" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(580.25, 327.5)
+scale = Vector2(2.00955, 2.00309)
+texture = ExtResource("2_dme2h")
+
+[node name="Background" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.2484, 0.2484, 0.2484, 1)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="UI"]
+custom_minimum_size = Vector2(800, 600)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -300.0
+offset_right = 400.0
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/Panel"]
+layout_mode = 0
+offset_right = 803.0
+offset_bottom = 318.0
+alignment = 1
+
+[node name="HeaderContainer" type="VBoxContainer" parent="UI/Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="title_label" type="Label" parent="UI/Panel/VBoxContainer/HeaderContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.582308, 0.81238, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_mf8ej")
+theme_override_font_sizes/font_size = 24
+text = "Ñawi - Ñawinchaspa yachay"
+horizontal_alignment = 1
+
+[node name="LanguageButton" type="Button" parent="UI/Panel/VBoxContainer/HeaderContainer"]
+layout_mode = 2
+text = "Quechua/Español"
+
+[node name="StoryContainer" type="VBoxContainer" parent="UI/Panel/VBoxContainer"]
+layout_mode = 2
+alignment = 1
+
+[node name="StoryTitle" type="Label" parent="UI/Panel/VBoxContainer/StoryContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Historia"
+horizontal_alignment = 1
+
+[node name="StoryText" type="RichTextLabel" parent="UI/Panel/VBoxContainer/StoryContainer"]
+layout_mode = 2
+bbcode_enabled = true
+text = "Storytext"
+fit_content = true
+
+[node name="StoryImage" type="Sprite2D" parent="UI/Panel/VBoxContainer/StoryContainer"]
+texture_filter = 1
+position = Vector2(395, 443)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("3_dme2h")
+
+[node name="QuestionContainer" type="VBoxContainer" parent="UI/Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="QuestionLabel" type="Label" parent="UI/Panel/VBoxContainer/QuestionContainer"]
+layout_mode = 2
+
+[node name="AnswersContainer" type="VBoxContainer" parent="UI/Panel/VBoxContainer/QuestionContainer"]
+layout_mode = 2
+
+[node name="AnswerA" type="Button" parent="UI/Panel/VBoxContainer/QuestionContainer/AnswersContainer"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+
+[node name="AnswerB" type="Button" parent="UI/Panel/VBoxContainer/QuestionContainer/AnswersContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="AnswerC" type="Button" parent="UI/Panel/VBoxContainer/QuestionContainer/AnswersContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="FeedbackLabel" type="Label" parent="UI/Panel/VBoxContainer/QuestionContainer"]
+layout_mode = 2
+
+[node name="NavigationContainer" type="HBoxContainer" parent="UI/Panel/VBoxContainer"]
+layout_mode = 2
+alignment = 1
+
+[node name="PrevButton" type="Button" parent="UI/Panel/VBoxContainer/NavigationContainer"]
+layout_mode = 2
+text = "Anterior"
+
+[node name="ScoreLabel" type="Label" parent="UI/Panel/VBoxContainer/NavigationContainer"]
+layout_mode = 2
+text = "Puntaje: 0/5"
+
+[node name="NextButton" type="Button" parent="UI/Panel/VBoxContainer/NavigationContainer"]
+layout_mode = 2
+text = "Siguiente"
+
+[node name="GameOverPanel" type="Panel" parent="UI"]
+offset_left = 532.0
+offset_top = 521.0
+offset_right = 672.0
+offset_bottom = 609.0
+
+[node name="GameOverContainer" type="VBoxContainer" parent="UI/GameOverPanel"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="GameOverTitle" type="Label" parent="UI/GameOverPanel/GameOverContainer"]
+layout_mode = 2
+text = "¡Felicitaciones!"
+
+[node name="FinalScore" type="Label" parent="UI/GameOverPanel/GameOverContainer"]
+layout_mode = 2
+
+[node name="RestartButton" type="Button" parent="UI/GameOverPanel/GameOverContainer"]
+layout_mode = 2
+text = "Jugar de Nuevo\""
+
+[node name="ExitButton" type="Button" parent="."]
+z_index = 3
+texture_filter = 1
+layout_mode = 0
+offset_left = 9.0
+offset_top = 4.0
+offset_right = 87.0
+offset_bottom = 75.0
+theme_override_styles/focus = SubResource("StyleBoxTexture_mf8ej")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_ua0sw")
+theme_override_styles/hover = SubResource("StyleBoxTexture_pku2u")
+theme_override_styles/normal = SubResource("StyleBoxTexture_3yj3f")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(578, 328)

@@ -1,0 +1,410 @@
+[gd_scene load_steps=34 format=3 uid="uid://bshllcgvn0j52"]
+
+[ext_resource type="Script" uid="uid://b6e0tpjuhjrw5" path="res://scripts/FractionsMarket.gd" id="1_xny83"]
+[ext_resource type="Script" uid="uid://bf8t5l0i2yvmy" path="res://scripts/Product.gd" id="2_bmgyy"]
+[ext_resource type="Texture2D" uid="uid://hwd04jix1yp0" path="res://sprites/UI/Dialouge UI/MediavelFree.png" id="3_3u2m0"]
+[ext_resource type="Texture2D" uid="uid://cp7um3apvylo" path="res://sprites/UI/buttons/Square Buttons 26x19.png" id="4_v37yf"]
+[ext_resource type="Texture2D" uid="uid://dxe4cq3qa4mti" path="res://sprites/UI/Dialouge UI/dialog box medium.png" id="5_2odop"]
+[ext_resource type="Texture2D" uid="uid://cdxtivw15m1t2" path="res://sprites/UI/buttons/Orange Button Icons.png" id="7_cmtxu"]
+[ext_resource type="Texture2D" uid="uid://cehrhv3o08v67" path="res://sprites/UI/Dialouge UI/GUI.png" id="7_ibgh7"]
+[ext_resource type="Texture2D" uid="uid://b40ix3dbd371l" path="res://sprites/Mundo/Bakcgrounds/back1.png" id="10_3u2m0"]
+[ext_resource type="Texture2D" uid="uid://5ij0ool2xo41" path="res://sprites/UI/Emotes/Teemo Basic emote animations sprite sheet.png" id="10_uktcq"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kp0co"]
+texture = ExtResource("3_3u2m0")
+texture_margin_left = 0.737079
+texture_margin_right = 0.654035
+region_rect = Rect2(223.753, 36.8276, 32.3145, 23.3)
+
+[sub_resource type="Resource" id="Resource_hx4ej"]
+metadata/__load_path__ = "res://sprites/Images/apu.svg"
+
+[sub_resource type="Resource" id="Resource_3u2m0"]
+metadata/__load_path__ = "res://sprites/Images/apu.svg"
+
+[sub_resource type="Resource" id="Resource_ibgh7"]
+metadata/__load_path__ = "res://sprites/Images/apu.svg"
+
+[sub_resource type="Resource" id="Resource_uktcq"]
+metadata/__load_path__ = "res://sprites/Images/apu.svg"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hx4ej"]
+texture = ExtResource("5_2odop")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ssoul"]
+texture = ExtResource("7_ibgh7")
+region_rect = Rect2(-0.171139, 95.8434, 48.3985, 32.2906)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3u2m0"]
+texture = ExtResource("4_v37yf")
+texture_margin_left = 4.01659
+texture_margin_top = 4.05181
+texture_margin_right = 4.03944
+texture_margin_bottom = 6.11645
+region_rect = Rect2(11.0436, 101.971, 25.9353, 19.0566)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cmtxu"]
+texture = ExtResource("7_cmtxu")
+region_rect = Rect2(0.8433, 192.767, 30.4266, 30.3559)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v37yf"]
+texture = ExtResource("7_cmtxu")
+region_rect = Rect2(64.9448, 192.827, 30.1353, 30.2672)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h7njp"]
+texture = ExtResource("7_cmtxu")
+region_rect = Rect2(32.9512, 192.731, 30.3173, 30.4165)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2odop"]
+texture = ExtResource("7_cmtxu")
+region_rect = Rect2(64.8154, 192.757, 30.4732, 30.3802)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7qvt"]
+atlas = ExtResource("10_uktcq")
+region = Rect2(0, 192, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qaeqe"]
+atlas = ExtResource("10_uktcq")
+region = Rect2(32, 192, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1nubx"]
+atlas = ExtResource("10_uktcq")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0kxcm"]
+atlas = ExtResource("10_uktcq")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_48hrj"]
+atlas = ExtResource("10_uktcq")
+region = Rect2(64, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wog20"]
+atlas = ExtResource("10_uktcq")
+region = Rect2(96, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gasgj"]
+atlas = ExtResource("10_uktcq")
+region = Rect2(128, 64, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_f2iss"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7qvt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qaeqe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7qvt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qaeqe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7qvt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qaeqe")
+}],
+"loop": true,
+"name": &"Felicidad 1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1nubx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0kxcm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_48hrj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wog20")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gasgj")
+}],
+"loop": true,
+"name": &"Normal",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ibgh7"]
+texture = ExtResource("7_cmtxu")
+region_rect = Rect2(192.921, 96.8028, 30.2732, 30.274)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uktcq"]
+texture = ExtResource("7_cmtxu")
+region_rect = Rect2(192.797, 96.9367, 30.3739, 30.122)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_b7qvt"]
+texture = ExtResource("7_cmtxu")
+region_rect = Rect2(224.757, 96.8778, 30.4883, 30.3769)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qaeqe"]
+texture = ExtResource("7_cmtxu")
+region_rect = Rect2(256.733, 96.8328, 30.5354, 30.4768)
+
+[node name="FractionsMarket" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xny83")
+
+[node name="Background" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.23923, 0.241578, 1)
+
+[node name="Panel" type="Panel" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarketStand" type="Control" parent="."]
+custom_minimum_size = Vector2(800, 200)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -400.0
+offset_top = -200.0
+offset_right = 400.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="StandImage" type="ColorRect" parent="MarketStand"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.545098, 0.270588, 0.0745098, 1)
+
+[node name="Panel" type="Panel" parent="MarketStand"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -11.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_kp0co")
+
+[node name="Products" type="HBoxContainer" parent="MarketStand"]
+layout_mode = 0
+offset_left = -176.0
+offset_right = 972.0
+offset_bottom = 200.0
+theme_override_constants/separation = 100
+alignment = 1
+
+[node name="CheeseProduct" type="Control" parent="MarketStand/Products"]
+custom_minimum_size = Vector2(150, 200)
+layout_mode = 2
+script = ExtResource("2_bmgyy")
+product_texture = SubResource("Resource_hx4ej")
+
+[node name="ProductContainer" type="VBoxContainer" parent="MarketStand/Products/CheeseProduct"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ProductLabel" type="Label" parent="MarketStand/Products/CheeseProduct/ProductContainer"]
+visible = false
+layout_mode = 2
+text = "QUESO"
+
+[node name="fraction_buttons_container" type="HBoxContainer" parent="MarketStand/Products/CheeseProduct/ProductContainer"]
+layout_mode = 2
+
+[node name="BreadProduct" type="Control" parent="MarketStand/Products"]
+custom_minimum_size = Vector2(150, 200)
+layout_mode = 2
+script = ExtResource("2_bmgyy")
+product_type = "pan"
+product_texture = SubResource("Resource_3u2m0")
+
+[node name="ProductContainer" type="VBoxContainer" parent="MarketStand/Products/BreadProduct"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ProductLabel" type="Label" parent="MarketStand/Products/BreadProduct/ProductContainer"]
+visible = false
+layout_mode = 2
+text = "PAN"
+
+[node name="FractionButtons" type="HBoxContainer" parent="MarketStand/Products/BreadProduct/ProductContainer"]
+layout_mode = 2
+
+[node name="PizzaProduct" type="Control" parent="MarketStand/Products"]
+custom_minimum_size = Vector2(150, 200)
+layout_mode = 2
+script = ExtResource("2_bmgyy")
+product_type = "pizza"
+product_texture = SubResource("Resource_ibgh7")
+
+[node name="ProductContainer" type="VBoxContainer" parent="MarketStand/Products/PizzaProduct"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ProductLabel" type="Label" parent="MarketStand/Products/PizzaProduct/ProductContainer"]
+visible = false
+layout_mode = 2
+text = "PIZZA
+"
+
+[node name="FractionButtons" type="HBoxContainer" parent="MarketStand/Products/PizzaProduct/ProductContainer"]
+layout_mode = 2
+
+[node name="CakeProduct" type="Control" parent="MarketStand/Products"]
+custom_minimum_size = Vector2(150, 200)
+layout_mode = 2
+script = ExtResource("2_bmgyy")
+product_type = "torta"
+product_texture = SubResource("Resource_uktcq")
+
+[node name="ProductContainer" type="VBoxContainer" parent="MarketStand/Products/CakeProduct"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ProductLabel" type="Label" parent="MarketStand/Products/CakeProduct/ProductContainer"]
+visible = false
+layout_mode = 2
+text = "PASTEL"
+
+[node name="FractionButtons" type="HBoxContainer" parent="MarketStand/Products/CakeProduct/ProductContainer"]
+layout_mode = 2
+
+[node name="UI" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 277.0
+offset_bottom = 40.0
+
+[node name="CustomerPanel" type="Panel" parent="UI"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 331.0
+offset_top = 321.0
+offset_right = 819.0
+offset_bottom = 391.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_hx4ej")
+
+[node name="customer_request_label" type="Label" parent="UI/CustomerPanel"]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 22.0
+offset_right = 460.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(0.8, 0.258824, 0.368627, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+text = "Pedido del cliente aparecerá aquí"
+
+[node name="ScorePanel" type="Panel" parent="UI"]
+texture_filter = 1
+custom_minimum_size = Vector2(200, 60)
+layout_mode = 0
+offset_left = 101.0
+offset_top = 17.0
+offset_right = 365.0
+offset_bottom = 108.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_ssoul")
+
+[node name="ScoreLabel" type="Label" parent="UI/ScorePanel"]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 30.0
+offset_right = 228.0
+offset_bottom = 87.0
+text = "Puntos: 0 | Clientes: 0/10"
+
+[node name="FeedbackPanel" type="Panel" parent="UI"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 403.0
+offset_top = 33.0
+offset_right = 880.0
+offset_bottom = 79.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_3u2m0")
+
+[node name="FeedbackLabel" type="Label" parent="UI/FeedbackPanel"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 10.0
+offset_right = 395.0
+offset_bottom = 42.0
+text = "Text"
+
+[node name="NextCustomerButton" type="Button" parent="UI"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 890.0
+offset_top = 450.0
+offset_right = 968.0
+offset_bottom = 521.0
+theme_override_styles/focus = SubResource("StyleBoxTexture_cmtxu")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_v37yf")
+theme_override_styles/hover = SubResource("StyleBoxTexture_h7njp")
+theme_override_styles/normal = SubResource("StyleBoxTexture_2odop")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(256, 314)
+scale = Vector2(6.95313, 7.60938)
+sprite_frames = SubResource("SpriteFrames_f2iss")
+animation = &"Normal"
+
+[node name="ExitButton" type="Button" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 9.0
+offset_top = 4.0
+offset_right = 87.0
+offset_bottom = 75.0
+theme_override_styles/focus = SubResource("StyleBoxTexture_ibgh7")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_uktcq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_b7qvt")
+theme_override_styles/normal = SubResource("StyleBoxTexture_qaeqe")
+
+[node name="Back1" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(575.5, 323)
+scale = Vector2(0.745443, 0.626953)
+texture = ExtResource("10_3u2m0")

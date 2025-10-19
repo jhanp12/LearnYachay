@@ -1,0 +1,88 @@
+[gd_scene load_steps=12 format=3 uid="uid://71gjmsjvh8w7"]
+
+[ext_resource type="Script" uid="uid://tyro5553juyn" path="res://scripts/AnswerImage.gd" id="1_u7txu"]
+[ext_resource type="Texture2D" uid="uid://ljnsma4sscb8" path="res://sprites/Mundo/MundoG/Cow.png" id="2_a2qjr"]
+[ext_resource type="Texture2D" uid="uid://cp7um3apvylo" path="res://sprites/UI/buttons/Square Buttons 26x19.png" id="2_htmyn"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vaci0"]
+texture = ExtResource("2_htmyn")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+region_rect = Rect2(11, 70, 26, 19)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dsdir"]
+atlas = ExtResource("2_a2qjr")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vkw84"]
+atlas = ExtResource("2_a2qjr")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0xxrq"]
+atlas = ExtResource("2_a2qjr")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b0f4b"]
+atlas = ExtResource("2_a2qjr")
+region = Rect2(96, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2iq6k"]
+atlas = ExtResource("2_a2qjr")
+region = Rect2(128, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pqbjh"]
+atlas = ExtResource("2_a2qjr")
+region = Rect2(160, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a2qjr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dsdir")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vkw84")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0xxrq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b0f4b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2iq6k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pqbjh")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="AnswerImage" type="Control"]
+custom_minimum_size = Vector2(150, 80)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 150.0
+offset_bottom = 80.0
+script = ExtResource("1_u7txu")
+
+[node name="Button" type="Button" parent="."]
+z_index = 2
+texture_filter = 1
+layout_mode = 0
+offset_top = -74.0
+offset_right = 49.0
+offset_bottom = -43.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_vaci0")
+text = "texto"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+z_index = 1
+texture_filter = 1
+position = Vector2(3, 12)
+scale = Vector2(5, 5)
+sprite_frames = SubResource("SpriteFrames_a2qjr")

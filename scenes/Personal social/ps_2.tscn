@@ -1,0 +1,138 @@
+[gd_scene load_steps=8 format=3 uid="uid://uy2ls5853mex"]
+
+[ext_resource type="Texture2D" uid="uid://6ni0ydgmha6n" path="res://sprites/Images/1.png" id="1_1qf8i"]
+[ext_resource type="Texture2D" uid="uid://cdxtivw15m1t2" path="res://sprites/UI/buttons/Orange Button Icons.png" id="1_m5n8j"]
+[ext_resource type="Script" uid="uid://ofvcdktwao6y" path="res://scenes/Personal social/ps_2.gd" id="1_x7qe5"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1qf8i"]
+texture = ExtResource("1_m5n8j")
+region_rect = Rect2(192.921, 96.8028, 30.2732, 30.274)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x7qe5"]
+texture = ExtResource("1_m5n8j")
+region_rect = Rect2(192.797, 96.9367, 30.3739, 30.122)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4p65u"]
+texture = ExtResource("1_m5n8j")
+region_rect = Rect2(224.757, 96.8778, 30.4883, 30.3769)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yrbj5"]
+texture = ExtResource("1_m5n8j")
+region_rect = Rect2(256.733, 96.8328, 30.5354, 30.4768)
+
+[node name="DecisionGame" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_x7qe5")
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -60.0
+offset_right = 60.0
+offset_bottom = 23.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 32
+text = "¿Qué harías tú?"
+
+[node name="ScenarioPanel" type="Panel" parent="."]
+custom_minimum_size = Vector2(600, 400)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -200.0
+offset_right = 300.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScenarioPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="ScenarioLabel" type="RichTextLabel" parent="ScenarioPanel/VBoxContainer"]
+layout_mode = 2
+bbcode_enabled = true
+fit_content = true
+
+[node name="ScenarioImage" type="TextureRect" parent="ScenarioPanel/VBoxContainer"]
+custom_minimum_size = Vector2(300, 200)
+layout_mode = 2
+expand_mode = 2
+stretch_mode = 5
+
+[node name="ChoicesContainer" type="VBoxContainer" parent="ScenarioPanel/VBoxContainer"]
+custom_minimum_size = Vector2(200, 100)
+layout_mode = 2
+alignment = 1
+
+[node name="ResultPanel" type="Panel" parent="."]
+custom_minimum_size = Vector2(600, 400)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ResultPanel"]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 151.0
+offset_right = 392.0
+offset_bottom = 209.0
+
+[node name="ResultLabel" type="RichTextLabel" parent="ResultPanel/VBoxContainer"]
+layout_mode = 2
+bbcode_enabled = true
+fit_content = true
+
+[node name="ResultImage" type="TextureRect" parent="ResultPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="NextButton" type="Button" parent="ResultPanel/VBoxContainer"]
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+text = "Continuar"
+
+[node name="1" type="Sprite2D" parent="."]
+z_index = -1
+texture_filter = 1
+position = Vector2(583, 326.5)
+scale = Vector2(2.05903, 2.09568)
+texture = ExtResource("1_1qf8i")
+
+[node name="ExitButton" type="Button" parent="."]
+z_index = 3
+texture_filter = 1
+layout_mode = 0
+offset_left = 9.0
+offset_top = 4.0
+offset_right = 87.0
+offset_bottom = 75.0
+theme_override_styles/focus = SubResource("StyleBoxTexture_1qf8i")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_x7qe5")
+theme_override_styles/hover = SubResource("StyleBoxTexture_4p65u")
+theme_override_styles/normal = SubResource("StyleBoxTexture_yrbj5")
